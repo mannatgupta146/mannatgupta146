@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/github/followers/mannatgupta146?label=Followers&style=flat&color=blue" />
 </p>
 
-🕒 Current time: `11:17 PM IST`
+🕒 Current time: `04:22 AM IST`
 
 
 # Hi 👋 I am Mannat Gupta!
